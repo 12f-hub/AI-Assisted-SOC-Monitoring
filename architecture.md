@@ -56,7 +56,7 @@ The AI-generated analysis supports investigation. It does not replace the SOC an
 | Analyzes alert information|
 +-------------+-------------+
               |
-3. Architecture Components
+## 3. Architecture Components
 
 Component
 
