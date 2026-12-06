@@ -1,6 +1,6 @@
-Components and Tools
+# Components and Tools
 
-1. Project Overview
+## 1. Project Overview
 
 This project uses a combination of endpoint monitoring, SIEM, Python automation, AI-assisted security analysis, structured data storage, API integration, and dashboard visualization.
 
