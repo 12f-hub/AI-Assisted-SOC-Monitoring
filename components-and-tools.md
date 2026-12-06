@@ -6,7 +6,7 @@ This project uses a combination of endpoint monitoring, SIEM, Python automation,
 
 The tools work together to collect endpoint security events, analyze selected alerts, store the results, and present them for SOC analyst review.
 
-2. Core Technologies
+## 2. Core Technologies
 
 Technology
 
